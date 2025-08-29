@@ -1,0 +1,71 @@
+/* Container (centering & background) */
+.quizpage-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f3f4f6; /* gray-100 */
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  padding: 1rem;
+}
+
+/* Card (when no user found) */
+.quizpage-card {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08);
+  max-width: 420px;
+  width: 400px;
+  text-align: center;
+  border: 1px solid #f0f0f0;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.quizpage-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Title */
+.quizpage-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ef4444; /* red-500 */
+  margin-bottom: 0.75rem;
+}
+
+/* Paragraph */
+.quizpage-text {
+  font-size: 1rem;
+  color: #4b5563; /* gray-600 */
+  line-height: 1.6;
+}
+
+/* Link */
+.quizpage-link {
+  color: #2563eb; /* blue-500 */
+  font-weight: 600;
+  text-decoration: underline;
+  transition: color 0.3s ease;
+}
+
+.quizpage-link:hover {
+  color: #1d4ed8; /* darker blue */
+}
+
+/* Responsive (mobile-first adjustments) */
+@media (max-width: 480px) {
+  .quizpage-card {
+    padding: 1.5rem;
+    border-radius: 12px;
+  }
+
+  .quizpage-title {
+    font-size: 1.25rem;
+  }
+
+  .quizpage-text {
+    font-size: 0.9rem;
+  }
+}

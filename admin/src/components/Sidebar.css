@@ -1,0 +1,110 @@
+/* Sidebar */
+.sidebar {
+  min-width: 200px; /* enough for text, but flexible */
+  max-width: 250px; /* optional, prevents it from becoming too wide */
+  background-color: #111;
+  color: white;
+  height: 100vh;
+  padding: 20px;
+  box-sizing: border-box;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+/* Sidebar Title */
+.sidebar-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* Navigation */
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Links & Dropdown Buttons */
+.sidebar-link,
+.sidebar-dropdown-btn {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: none;
+  border: none;
+  color: white;
+  text-decoration: none;
+  padding: 10px 12px;
+  font-size: 15px;
+  cursor: pointer;
+  border-radius: 5px;
+  width: 100%;
+  text-align: left;
+}
+
+.sidebar-link:hover,
+.sidebar-dropdown-btn:hover {
+  background-color: #333;
+}
+
+.sidebar-link.active,
+.sidebar-dropdown-link.active {
+  background-color: #444;
+  font-weight: bold;
+}
+
+/* Dropdown */
+.sidebar-dropdown {
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-dropdown-content {
+  display: flex;
+  flex-direction: column;
+  margin-left: 15px;
+  gap: 5px;
+  padding-left: 10px;
+  border-left: 2px solid #444;
+  margin-top: 5px;
+}
+
+.sidebar-dropdown-link {
+  color: #ddd;
+  text-decoration: none;
+  padding: 8px 10px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.sidebar-dropdown-link:hover {
+  background-color: #333;
+  color: #fff;
+}
+
+/* Arrows */
+.arrow {
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  padding: 3px;
+  margin-left: auto;
+  transition: transform 0.3s ease;
+}
+
+.arrow.down {
+  transform: rotate(45deg);
+}
+
+.arrow.up {
+  transform: rotate(-135deg);
+}
+
+/* Dashboard (Content beside sidebar) */
+.dashboard {
+  margin-left: auto; /* auto-adjust instead of fixed 240px */
+  padding: 20px;
+  margin-left: 220px; /* keeps spacing for sidebar */
+  transition: margin-left 0.3s ease;
+}

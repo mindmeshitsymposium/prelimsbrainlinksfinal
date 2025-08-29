@@ -1,0 +1,65 @@
+.quiz-status {
+  padding: 25px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  max-width: 400px;
+  margin: 20px auto;
+  text-align: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Title */
+.quiz-status h2 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+/* Status Text */
+.quiz-status p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.quiz-status strong {
+  font-weight: 600;
+}
+
+.quiz-status .active {
+  color: #16a34a; /* Green */
+}
+
+.quiz-status .inactive {
+  color: #dc2626; /* Red */
+}
+
+/* Button */
+.quiz-status button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.quiz-status button.start {
+  background: #2563eb;
+  color: #fff;
+}
+
+.quiz-status button.start:hover {
+  background: #1e40af;
+}
+
+.quiz-status button.stop {
+  background: #dc2626;
+  color: #fff;
+}
+
+.quiz-status button.stop:hover {
+  background: #b91c1c;
+}

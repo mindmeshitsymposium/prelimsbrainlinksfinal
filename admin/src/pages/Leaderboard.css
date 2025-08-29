@@ -1,0 +1,74 @@
+.leaderboard-page {
+  padding: 25px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  margin: 20px 0 20px 250px; /* Adjust if sidebar width changes */
+  max-width: 1300px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Heading */
+.leaderboard-page h2 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #333;
+  text-align: center;
+}
+
+/* Table */
+.leaderboard-table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+/* Table header */
+.leaderboard-table thead {
+  background: #2563eb;
+  color: #fff;
+}
+
+.leaderboard-table th {
+  text-align: left;
+  padding: 14px 16px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* Table body */
+.leaderboard-table td {
+  padding: 14px 16px;
+  font-size: 14px;
+  color: #333;
+  border-bottom: 1px solid #e5e7eb;
+  vertical-align: top;
+}
+
+/* Zebra striping */
+.leaderboard-table tbody tr:nth-child(even) {
+  background: #f9fafb;
+}
+
+/* Hover effect */
+.leaderboard-table tbody tr:hover {
+  background: #f3f4f6;
+  transition: background 0.2s ease;
+}
+
+/* Member details (name + mobile) */
+.leaderboard-table small {
+  display: block;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* Empty state */
+.leaderboard-table td[colspan="6"] {
+  text-align: center;
+  padding: 20px;
+  font-style: italic;
+  color: #6b7280;
+}
